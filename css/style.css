@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    height: 2000px;
+}
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.light {
+    background-color: white;
+    color: black;
+}
+
+.blue {
+    background-color: #3498db;
+    color: white;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+}
